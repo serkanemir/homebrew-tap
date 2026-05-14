@@ -1,8 +1,8 @@
 class CmdV < Formula
   desc "Paste clipboard images into Finder as files with Cmd+V"
   homepage "https://github.com/serkanemir/cmd-v"
-  url "https://github.com/serkanemir/cmd-v/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "d7ff05213527eca75f8537f38ef7df6deb9a24ee1ceb357ada50df86c7ff7a42"
+  url "https://github.com/serkanemir/cmd-v/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "178d26b7a3989356ecdc62d02fcae5e8c8034b404c89fbd6857340f32f842baa"
   license "MIT"
 
   depends_on xcode: :build
